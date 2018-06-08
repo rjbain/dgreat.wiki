@@ -2,7 +2,7 @@
 
 Since both types of links are built into the same content type (Favorite Links) and operate off of similar interfaces, they have some shared functionality.
 
-### Flagging Links
+### Flagging/Unflagging Links
 
 **User Story**: As a MyUSF user, I want to be able to flag the Links that are important to me and have them show up in a custom list of "My Favorite Apps" so I can more efficiently access USF web services.
 
@@ -10,6 +10,7 @@ Since both types of links are built into the same content type (Favorite Links) 
 2. Navigate to /favorite-links/allapps OR /quick-links/allapps
 3. Click on the "Flag this item" link in the left hand column next to an item.
 4. Navigate to /favorite-links OR /quick-links. You should see that item at the bottom of the list.
+5. Try clicking "unflag this item" and hitting "Save". The item should no longer show up.
 
 ### Weighting Links
 
