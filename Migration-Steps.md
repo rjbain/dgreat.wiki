@@ -5,7 +5,8 @@ Steps for running migrations for dgreat:
 3. Scrape content from TEST
 4. Massage csv file containing node data
 5. Pull dgreat DEV DB to local to prepare for migrations
-6. Run migrations:
+6. Run `lando composer install`
+7. Run migrations:
 
 lando drush mim --group=insert_group --feedback="1 seconds"
 
