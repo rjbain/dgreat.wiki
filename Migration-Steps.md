@@ -6,6 +6,7 @@ Steps for running migrations for dgreat:
 4. Massage csv file containing node data
 5. Pull dgreat DEV DB to local to prepare for migrations
 6. Run migrations:
+
 lando drush mim --group=insert_group --feedback="1 seconds"
 
 lando drush mim --group=users --feedback="1 seconds"
