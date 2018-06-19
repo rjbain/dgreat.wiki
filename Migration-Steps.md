@@ -8,7 +8,7 @@ Steps for running migrations for dgreat:
 6. Run `lando composer install`
 7. Enable devel_generate module
 8. Delete nodes: `lando drush genc --kill --types=event 0 0`
-9. If favorite_links don't delete, try rolling back the migration: `lando drush migrate-rollback upgrade_d7_node_favorite_link
+9. If favorite_links don't delete, try rolling back the migration: `lando drush migrate-rollback upgrade_d7_node_favorite_link`
 10. If that doesn't work:
 ```
 Comment out this code from Drupal\Core\Entity\EntityStorageBase.php (temporarily):
