@@ -8,29 +8,18 @@ Steps for running migrations for dgreat:
 6. Run `lando composer install`
 7. Enable devel_generate module
 8. Delete nodes: 
-`lando drush genc --kill --types=event 0 0`
-
-`lando drush genc --kill --types=page 0 0`
-
-`lando drush genc --kill --types=twitter 0 0`
-
-`lando drush genc --kill --types=instagram 0 0`
-
-`lando drush genc --kill --types=announcement 0 0`
-
-`lando drush genc --kill --types=article 0 0`
-
-`lando drush genc --kill --types=event_search 0 0`
-
-`lando drush genc --kill --types=hero_image 0 0`
-
-`lando drush genc --kill --types=news 0 0`
-
-`lando drush genc --kill --types=usf_service 0 0`
-
-`lando drush genc --kill --types=webform 0 0`
-
-`lando drush genc --kill --types=favorite_link 0 0`
+* `lando drush genc --kill --types=event 0 0`
+* `lando drush genc --kill --types=page 0 0`
+* `lando drush genc --kill --types=twitter 0 0`
+* `lando drush genc --kill --types=instagram 0 0`
+* `lando drush genc --kill --types=announcement 0 0`
+* `lando drush genc --kill --types=article 0 0`
+*`lando drush genc --kill --types=event_search 0 0`
+*`lando drush genc --kill --types=hero_image 0 0`
+*`lando drush genc --kill --types=news 0 0`
+*`lando drush genc --kill --types=usf_service 0 0`
+*`lando drush genc --kill --types=webform 0 0`
+*`lando drush genc --kill --types=favorite_link 0 0`
 
 9. If favorite_links don't delete, try rolling back the migration: `lando drush migrate-rollback upgrade_d7_node_favorite_link`
 10. If that doesn't work:
@@ -46,7 +35,8 @@ Comment out this code from Drupal\Core\Entity\EntityStorageBase.php (temporarily
 `lando mysql`
 `use pantheon;`
 `ALTER TABLE node AUTO_INCREMENT = 1;`
-12. Run migrations:
+12. Pull the usfi db to local, make sure it's running in lando
+13. Run migrations:
 
 * `lando drush mim --group=insert_group --feedback="1 seconds"`
 * `lando drush mim --group=users --feedback="1 seconds"`
