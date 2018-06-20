@@ -31,7 +31,8 @@ Comment out this code from Drupal\Core\Entity\EntityStorageBase.php (temporarily
 //    }
 ```
 10. If that doesn't work, install the delete_all module and run: `lando drush delete-all-delete-content`
-8. Run migrations:
+11. Reset the index on the node table `ALTER TABLE node AUTO_INCREMENT = 1;`
+12. Run migrations:
 
 * `lando drush mim --group=insert_group --feedback="1 seconds"`
 * `lando drush mim --group=users --feedback="1 seconds"`
