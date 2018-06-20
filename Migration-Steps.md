@@ -35,7 +35,7 @@ Comment out this code from Drupal\Core\Entity\EntityStorageBase.php (temporarily
 `lando mysql`
 `use pantheon;`
 `ALTER TABLE node AUTO_INCREMENT = 1;`
-12. Pull the usfi db to local, make sure it's running in lando
+12. Pull the usfi db to local, make sure it's running in lando: https://usfi.lndo.site:444/
 13. Run migrations:
 
 * `lando drush mim --group=insert_group --feedback="1 seconds"`
