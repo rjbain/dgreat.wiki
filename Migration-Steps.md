@@ -36,7 +36,8 @@ Comment out this code from Drupal\Core\Entity\EntityStorageBase.php (temporarily
 `use pantheon;`
 `ALTER TABLE node AUTO_INCREMENT = 1;`
 12. Pull the usfi db to local, make sure it's running in lando: https://usfi.lndo.site:444/
-13. Run migrations:
+13. Enable the `aap_user_delete` module on usfi and delete users who haven't logged in during the previous year
+14. Run migrations:
 
 * `lando drush mim --group=insert_group --feedback="1 seconds"`
 * `lando drush mim --group=users --feedback="1 seconds"`
@@ -45,4 +46,4 @@ Comment out this code from Drupal\Core\Entity\EntityStorageBase.php (temporarily
 * `lando drush mim --group=dgreat --feedback="1 seconds" --force`
 * `lando drush mim dgreat_files --feedback="1 seconds"`
 
-14. If a migration won't run because it's "importing", `lando drush mrs upgrade_d7_user` (for example) to reset
+15. If a migration won't run because it's "importing", `lando drush mrs upgrade_d7_user` (for example) to reset
