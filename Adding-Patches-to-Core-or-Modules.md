@@ -4,7 +4,7 @@ The USF site makes use of the [composer patches project](https://github.com/cwea
 {
   "patches": {
     "vendor/package": {
-      "http://issuelink description of issue": "http://url/to/raw/patchfile.patch
+      "http://issuelink description of issue": "http://url/to/raw/patchfile.patch"
     }
   }
 }
