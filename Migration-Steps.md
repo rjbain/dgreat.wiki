@@ -2,7 +2,7 @@ Steps for running migrations for dgreat:
 
 1. Freeze content on myUSF (prod)
 2. Sync DB and Files to TEST
-3. Crawl urls from TEST using php script and then scrape content
+3. Export url aliases from TEST and then scrape content
 4. Massage csv file containing node data, upload to dev
 5. Pull dgreat DEV DB to local to prepare for migrations
 6. Run `lando composer install`
