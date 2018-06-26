@@ -7,7 +7,7 @@ Steps for running migrations for dgreat:
 5. Pull dgreat DEV DB to local to prepare for migrations
 6. Run `lando composer install`
 7. Enable devel_generate module
-8. Delete nodes: 
+8. Enable `devel_generate`, delete nodes: 
 * `lando drush genc --kill --types=event 0 0`
 * `lando drush genc --kill --types=page 0 0`
 * `lando drush genc --kill --types=twitter 0 0`
