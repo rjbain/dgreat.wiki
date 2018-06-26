@@ -48,3 +48,4 @@ Comment out this code from Drupal\Core\Entity\EntityStorageBase.php (temporarily
 
 15. If a migration won't run because it's "importing", `lando drush mrs upgrade_d7_user` (for example) to reset
 16. If a migration isn't found, try (repeatedly) restarting lando and clearing cache. Also try waking up the sites by clicking around
+17. Export the database `lando db-export` then upload it to it's destination
