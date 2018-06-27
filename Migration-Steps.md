@@ -37,7 +37,13 @@ Comment out this code from Drupal\Core\Entity\EntityStorageBase.php (temporarily
 `ALTER TABLE node AUTO_INCREMENT = 1;`
 12. Pull the usfi db to local, make sure it's running in lando: https://usfi.lndo.site:444/
 13. Enable the `aap_user_delete` module on usfi and delete users who haven't logged in during the previous year
-14. Run migrations:
+14. If user 0 gets deleted, run these two drush commands:
+
+`lando drush -u 1 sql-query "INSERT INTO users (name, pass, mail, theme, signature, language, init, timezone) VALUES ('', '', '', '', '', '', '', '')"`
+
+`lando drush -u 1 sql-query "UPDATE users SET uid = 0 WHERE name = ''"`
+
+15. Run migrations:
 
 * `lando drush mim --group=insert_group --feedback="1 seconds"`
 * `lando drush mim --group=users --feedback="1 seconds"`
@@ -46,11 +52,11 @@ Comment out this code from Drupal\Core\Entity\EntityStorageBase.php (temporarily
 * `lando drush mim --group=dgreat --feedback="1 seconds" --force`
 * `lando drush mim --group=dgreat_files --feedback="1 seconds"`
 
-15. If a migration won't run because it's "importing", `lando drush mrs upgrade_d7_user` (for example) to reset
-16. If a migration isn't found, try (repeatedly) restarting lando and clearing cache. Also try waking up the sites by clicking around
-17. Delete old users (around 2,9493)
-18. Delete all images
-19. Export the files (first create vars: export ENV=pr-tandem4 & export SITE=41cad7fe-472d-43a9-a470-d391b9622376):
+16. If a migration won't run because it's "importing", `lando drush mrs upgrade_d7_user` (for example) to reset
+17. If a migration isn't found, try (repeatedly) restarting lando and clearing cache. Also try waking up the sites by clicking around
+18. Delete old users (around 2,9493)
+19. Delete all images
+20. Export the files (first create vars: export ENV=pr-tandem4 & export SITE=41cad7fe-472d-43a9-a470-d391b9622376):
 
 `rsync -rLvz --size-only --ipv4 --progress -e 'ssh -p 2222' ./files/. --temp-dir=~/tmp/ $ENV.$SITE@appserver.$ENV.$SITE.drush.in:files/` 
 
