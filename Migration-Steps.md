@@ -54,7 +54,7 @@ Comment out this code from Drupal\Core\Entity\EntityStorageBase.php (temporarily
 
 16. If a migration won't run because it's "importing", `lando drush mrs upgrade_d7_user` (for example) to reset
 17. If a migration isn't found, try (repeatedly) restarting lando and clearing cache. Also try waking up the sites by clicking around
-18. Delete old users (around 2,9493)
+18. Delete old users (around 2,9493): `https://usfi.lndo.site:444/admin/config/system/user-delete`
 19. Delete all images
 20. Export the files (first create vars: export ENV=pr-tandem4 & export SITE=41cad7fe-472d-43a9-a470-d391b9622376):
 
