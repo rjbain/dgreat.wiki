@@ -50,4 +50,6 @@ Comment out this code from Drupal\Core\Entity\EntityStorageBase.php (temporarily
 16. If a migration isn't found, try (repeatedly) restarting lando and clearing cache. Also try waking up the sites by clicking around
 17. Delete old users (around 2,9493)
 18. Delete all images
-19. Export the files `terminus rsync ./path/to/local/files dgreat.env_name:files` and database `lando db-export` then upload it to it's destination
+19. Export the files (first create vars: export ENV=pr-tandem4 & export SITE=41cad7fe-472d-43a9-a470-d391b9622376):
+`rsync -rLvz --size-only --ipv4 --progress -e 'ssh -p 2222' ./files/. --temp-dir=~/tmp/ $ENV.$SITE@appserver.$ENV.$SITE.drush.in:files/` 
+and database: `lando db-export` then upload it to it's destination
