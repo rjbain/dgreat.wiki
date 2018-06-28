@@ -1,7 +1,7 @@
 Steps for running migrations for dgreat:
 
-1. Freeze content on myUSF (prod)
-2. Sync DB and Files to TEST
+1. Before content freeze, delete content from dev-dgreat
+2. After content freeze, sync DB and Files to TEST
 3. Export url aliases from TEST and then scrape content
 4. Massage csv file containing node data
 5. Pull dgreat DEV DB to local to prepare for migrations
