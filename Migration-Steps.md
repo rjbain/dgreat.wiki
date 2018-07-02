@@ -5,7 +5,7 @@ Steps for running migrations for dgreat:
 3. Export url aliases from TEST and then scrape content
 4. Massage csv file containing node data
 5. Pull dgreat DEV DB to local to prepare for migrations. Add csv file to /sites/default/files (update file name in ymls)
-6. Run `lando composer install`. If there are missing core files: `rm -fr web/core/lib/Drupal/Core/`, then `lando composer install` again.
+6. Run `lando composer install`. If there are missing core files: `rm -fr web/core/`, then `lando composer install` again.
 7. Rollback any migrations you find. Then enable `devel_generate` module
 8. Enable `devel_generate`, delete nodes that are still around: 
 * `lando drush genc --kill --types=event 0 0`
