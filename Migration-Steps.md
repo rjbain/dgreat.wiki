@@ -47,7 +47,7 @@ Comment out this code from Drupal\Core\Entity\EntityStorageBase.php (temporarily
 15. Run migrations:
 
 * `lando drush mim --group=insert_group --feedback="1 seconds"`
-* `lando drush mim --group=users --feedback="1 seconds"`
+* `lando drush mim --group=users --feedback="1 seconds" --update`
 * `lando drush mim body_to_paragraph --feedback="1 seconds"`
 * `lando drush mim pages --feedback="1 seconds" --force`
 * `lando drush mim --group=dgreat --feedback="1 seconds" --force`
