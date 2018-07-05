@@ -62,4 +62,6 @@ Comment out this code from Drupal\Core\Entity\EntityStorageBase.php (temporarily
 
 `rsync -rLvz --size-only --ipv4 --progress -e 'ssh -p 2222' ./files/. --temp-dir=~/tmp/ $ENV.$SITE@appserver.$ENV.$SITE.drush.in:files/` 
 
+22. Delete all the spaces: `/admin/group`
+
 and database: `lando db-export` then upload it to it's destination
