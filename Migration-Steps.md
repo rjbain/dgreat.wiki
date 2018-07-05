@@ -36,7 +36,7 @@ Comment out this code from Drupal\Core\Entity\EntityStorageBase.php (temporarily
 `use pantheon;`
 `ALTER TABLE node AUTO_INCREMENT = 1;`
 12. Pull the usfi db to local, make sure it's running in lando: `https://usfi.lndo.site:444/`
-13. Enable the `aap_user_delete` module on usfi and delete users who haven't logged in during the previous year: 
+13. Disable devel (trying to avoid test accounts being created). Enable the `aap_user_delete` module on usfi and delete users who haven't logged in during the previous year: 
 `https://usfi.lndo.site:444/admin/config/system/user-delete`
 14. If user 0 gets deleted, run these two drush commands:
 
