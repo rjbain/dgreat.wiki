@@ -44,6 +44,8 @@ Comment out this code from Drupal\Core\Entity\EntityStorageBase.php (temporarily
 
 `lando drush -u 1 sql-query "UPDATE users SET uid = 0 WHERE name = ''"`
 
+Then delete users from the D8 db (may need to enable `devel_generate`): `/admin/config/development/generate/user`.
+
 15. Run migrations:
 
 * `lando drush mim --group=insert_group --feedback="1 seconds"`
