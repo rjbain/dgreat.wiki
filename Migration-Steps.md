@@ -65,5 +65,5 @@ Then delete users from the D8 db (may need to enable `devel_generate`): `/admin/
 `rsync -rLvz --size-only --ipv4 --progress -e 'ssh -p 2222' ./files/. --temp-dir=~/tmp/ $ENV.$SITE@appserver.$ENV.$SITE.drush.in:files/` 
 
 22. Delete all the spaces: `/admin/group`
-
+23. Map roles to groups, e.g. `/group/4523/edit`
 and database: `lando db-export` then upload it to it's destination
