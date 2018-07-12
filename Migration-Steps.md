@@ -1,7 +1,11 @@
 Steps for running migrations for dgreat:
 
-1. Before content freeze, delete content from dev-dgreat. Enable delete_all mod, then run `drush delete-all-delete-content` Also, users... Try `delete-all-delete-users`. If that doesn't work (PsyShell):
+1. Before content freeze, delete content from dev-dgreat. Enable delete_all mod, then run `drush delete-all-delete-content` 
+
+Also, users... Try `delete-all-delete-users`. If that doesn't work (PsyShell):
+
 `$users = \Drupal::entityQuery('user')->condition('uid', 1, '!=')->condition('uid', 0, '!=')->execute();`
+
 2. After content freeze, sync DB and Files to TEST
 3. Export url aliases from TEST and then scrape content
 4. Massage csv file containing node data
