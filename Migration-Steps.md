@@ -6,6 +6,8 @@ Also, users... Try `delete-all-delete-users`. If that doesn't work (PsyShell):
 
 `$users = \Drupal::entityQuery('user')->condition('uid', 1, '!=')->condition('uid', 0, '!=')->execute();`
 
+`user_delete_multiple(array_keys($users));`
+
 2. After content freeze, sync DB and Files to TEST
 3. Export url aliases from TEST and then scrape content
 4. Massage csv file containing node data
