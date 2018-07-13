@@ -56,7 +56,7 @@ Then delete users from the D8 db (may need to enable `devel_generate`): `/admin/
 15. Run migrations:
 
 * `lando drush mim --group=insert_group --feedback="1 seconds"`
-* Delete all the spaces: `/admin/group`
+* Rollback the spaces `lando drush migrate-rollback upgrade_d7_node_oa_space`
 * `lando drush mim --group=users --feedback="1 seconds"` can add `--limit=100` if testing
 * `lando drush mim body_to_paragraph --feedback="1 seconds"`
 * `lando drush mim pages --feedback="1 seconds" --force`
