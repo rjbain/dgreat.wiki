@@ -8,7 +8,7 @@ Also, users... Try `delete-all-delete-users`. If that doesn't work (PsyShell):
 
 `user_delete_multiple(array_keys($users));`
 
-2. After content freeze, sync DB and Files to TEST
+2. After content freeze, sync DB and Files to TEST. Make all private spaces public.
 3. Export url aliases from TEST and then scrape content
 4. Massage csv file containing node data
 5. Pull dgreat DEV DB to local to prepare for migrations. Add csv file to /sites/default/files (update file name in ymls)
