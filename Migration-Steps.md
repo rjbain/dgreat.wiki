@@ -56,6 +56,7 @@ Then delete users from the D8 db (may need to enable `devel_generate`): `/admin/
 15. Run migrations:
 
 * `lando drush mim --group=insert_group --feedback="1 seconds"`
+* Delete all the spaces: `/admin/group`
 * `lando drush mim --group=users --feedback="1 seconds"` can add `--limit=100` if testing
 * `lando drush mim body_to_paragraph --feedback="1 seconds"`
 * `lando drush mim pages --feedback="1 seconds" --force`
@@ -71,6 +72,5 @@ Then delete users from the D8 db (may need to enable `devel_generate`): `/admin/
 
 `rsync -rLvz --size-only --ipv4 --progress -e 'ssh -p 2222' ./files/. --temp-dir=~/tmp/ $ENV.$SITE@appserver.$ENV.$SITE.drush.in:files/` 
 
-22. Delete all the spaces: `/admin/group`
-23. Map roles to groups, e.g. `/group/4523/edit`
+22. Map roles to groups, e.g. `/group/4523/edit`
 and database: `lando db-export` then upload it to it's destination
