@@ -61,6 +61,7 @@ Then delete users from the D8 db (may need to enable `devel_generate`): `/admin/
 * `lando drush mim body_to_paragraph --feedback="1 seconds"`
 * `lando drush mim pages --feedback="1 seconds" --force`
 * `lando drush mim --group=dgreat --feedback="1 seconds" --force`
+* `lando drush mim --group=nodes --feedback="1 seconds"`
 * `lando drush mim --group=dgreat_files --feedback="1 seconds"`
 
 16. If a migration won't run because it's "importing", `lando drush mrs upgrade_d7_user` (for example) to reset
