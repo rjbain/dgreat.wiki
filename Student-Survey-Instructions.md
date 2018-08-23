@@ -14,10 +14,10 @@ Steps to test the Student Survey:
 8. Click Add element.
 9. Select 'Student Survey Rating'
 ![skitch 8](https://user-images.githubusercontent.com/3948808/42056417-22894846-7ae8-11e8-83ea-659dd0d67164.png)
-10. Fill our form, including Salesforce id. I think this would be provided by the Salesforce admins, but we can use any string for the test.
+10. Fill our form, including Salesforce ID. I think this would be provided by the Salesforce admins, but we can use any string for the test.
 11. Save the elements
 12. This data should persist when reloading the page.
-13. After you create the webform go here and import the xml from banner: /admin/config/system/student_survey_settings. This would be the list of users who we want to show the form to. This list will overwrite any previously uploaded lists.
+13. After you create the webform go here and import the xml from banner: /admin/config/system/student_survey_settings. This would be the list of users who we want to show the form to. This list will overwrite any previously uploaded lists, but the caches will need to be cleared for the new list to be used.
 14. Place the Student Survey block in the Content region, here /admin/structure/block
 15. Select whatever survey you want to show from the dropdown on the Student Survey block configuration screen
 16. Then login as one of the selected students (or add yourself to the list), you should be hit with a popup, refresh the page and it will go away. Log out, and back in, and fill it out
@@ -25,5 +25,7 @@ Steps to test the Student Survey:
 18. To disable the student survey, disable the Student Survey block
 
 ## Deployment Notes
+1. Merge to master
+2. When pushing up to TEST and LIVE, you'll need to run `drush cim` to enable the survey module.
 
 
