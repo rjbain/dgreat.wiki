@@ -1,6 +1,6 @@
 Steps to test the Student Survey:
 
-1. Go here: https://pr-152-stud-dgreat.pantheonsite.io/admin/structure/webform/templates
+1. Go here: /admin/structure/webform/templates
 2. Click 'select' next to 'Student Survey'
 ![skitch](https://user-images.githubusercontent.com/3948808/42056114-45fd9aee-7ae7-11e8-8258-7873ce6c6dc4.png)
 3. Fill out the popup form with some data and submit
