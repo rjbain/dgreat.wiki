@@ -28,4 +28,6 @@ Steps to test the Student Survey:
 1. Merge to master
 2. When pushing up to TEST and LIVE, you'll need to run `drush cim` to enable the survey module.
 
+## Troubleshooting
+1. If one of the questions is blank, try rearranging them on the backend (i.e. move the top one below the second one) and hit save.
 
